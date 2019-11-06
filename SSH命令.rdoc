@@ -1,4 +1,3 @@
-Welcome to the wendy wiki!
 目录：df
 清屏：clear
 ping：ping
