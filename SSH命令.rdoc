@@ -1,5 +1,9 @@
 目录：df
 
+修改密码：passwd
+
+重启VPS服务器：reboot
+
 清屏：clear
 
 ping：ping
